@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tic Tac Toe — Play vs AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Tic Tac Toe</h1>
+    <p class="subtitle">You are X — play against an unbeatable AI (O).</p>
+
+    <section class="game">
+      <div class="board" id="board" aria-label="Tic Tac Toe board" role="grid"></div>
+      <div class="controls">
+        <div id="status" class="status">Your move</div>
+        <button id="reset">Reset</button>
+      </div>
+    </section>
+
+    <footer class="note">Click a square to play. The AI uses minimax for optimal play.</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
